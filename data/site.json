@@ -184,6 +184,14 @@
   ],
   "sold": [
     {
+      "id": "jwb8b4",
+      "from": "reggie",
+      "name": "Lolly",
+      "place": "Dover",
+      "year": "2026",
+      "photo": "img/lolly-mwj8h7p9ihg.jpg"
+    },
+    {
       "id": "blue",
       "name": "Velma",
       "place": "Essex",
