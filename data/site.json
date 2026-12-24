@@ -7,7 +7,7 @@
       "sex": "Female",
       "dob": "2026-08-18",
       "ready": "Ready 13 Oct",
-      "status": "available",
+      "status": "sold",
       "price": 2500,
       "chips": [
         "Vet-checked",
@@ -25,6 +25,31 @@
         "img/lolly-mwj8h7qpxmj.jpg",
         "img/lolly-mwj8h7rsn2g.jpg",
         "img/lolly-mwj8h7tacdc.jpg"
+      ]
+    },
+    {
+      "id": "mfbzl9",
+      "name": "Luv Hearts",
+      "colour": "Merle",
+      "sex": "Female",
+      "dob": "2026-08-18",
+      "ready": "Ready 13 Oct",
+      "status": "available",
+      "price": 2000,
+      "chips": [
+        "Vet-checked",
+        "Microchipped",
+        "1st vaccination",
+        "Flea & worm treated",
+        "KC registered",
+        "2nd vaccination"
+      ],
+      "photos": [
+        "img/luv-hearts-mwj8onihx4z.jpg",
+        "img/luv-hearts-mwj8onjt7nr.jpg",
+        "img/luv-hearts-mwj8onlojlz.jpg",
+        "img/luv-hearts-mwj8onn3u3n.jpg",
+        "img/luv-hearts-mwj8onofu3w.jpg"
       ]
     },
     {
@@ -76,31 +101,6 @@
         "img/skittlez-mwj8ncpnnxb.jpg",
         "img/skittlez-mwj8ncr441w.jpg",
         "img/skittlez-mwj8ncsobqy.jpg"
-      ]
-    },
-    {
-      "id": "mfbzl9",
-      "name": "Luv Hearts",
-      "colour": "Merle",
-      "sex": "Female",
-      "dob": "2026-08-18",
-      "ready": "Ready 13 Oct",
-      "status": "available",
-      "price": 2000,
-      "chips": [
-        "Vet-checked",
-        "Microchipped",
-        "1st vaccination",
-        "Flea & worm treated",
-        "KC registered",
-        "2nd vaccination"
-      ],
-      "photos": [
-        "img/luv-hearts-mwj8onihx4z.jpg",
-        "img/luv-hearts-mwj8onjt7nr.jpg",
-        "img/luv-hearts-mwj8onlojlz.jpg",
-        "img/luv-hearts-mwj8onn3u3n.jpg",
-        "img/luv-hearts-mwj8onofu3w.jpg"
       ]
     }
   ],
